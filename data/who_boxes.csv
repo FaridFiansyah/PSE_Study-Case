@@ -1,0 +1,4 @@
+id,source,ext_L_mm,ext_W_mm,ext_H_mm,int_L_mm,int_W_mm,int_H_mm,ins_mm,ins_material,n_packs,pack_L,cold_life_h,warm_life_h,cool_life_h,spec_ref,pqs_valid_until,verified
+E004-025,https://extranet.who.int/prequal/immunization-devices/e004-025,780,550,560,530,310,350,110,polyurethane,39,0.4,131.75,47.52,46.60,E004/CB01.3,31 May 2027,datasheet re-read 2026-12-25
+E004-069,https://extranet.who.int/prequal/sites/default/files/imd_products/37b378dd-65c0-4492-b4fa-d47db7a4ef19_0.pdf,775,545,485,560,330,260,105,polyurethane,24,0.6,134.65,42.50,44.23,not stated,May 2024,datasheet re-read 2026-12-25
+E004-023,https://extranet.who.int/prequal/sites/default/files/imd_products/1fe463bb-69ff-4787-9697-73d178787d70_0.pdf,624,502,426,403,282,211,100,polyurethane,26,0.4,132.30,48.68,29.78,not stated,May 2024,datasheet re-read 2026-12-25
