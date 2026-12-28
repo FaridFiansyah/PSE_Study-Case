@@ -1,6 +1,6 @@
 <div align="center">
 
-# ❄️ PSE_COLD_CHAIN
+# PSE_STUDY_CASE
 
 ### Pemodelan Termal Cold Box Pasif & Analisis Risiko Monte Carlo
 
@@ -11,20 +11,20 @@
 
 **Analisis ketahanan suhu 2–8 °C pada cold box pasif dalam kondisi yang merepresentasikan Jakarta.**
 
-[📄 Laporan Lengkap](Laporan_Teknis_Cold_Box.pdf) · [📊 Hasil Utama](results/main_mc.csv) · [🖼️ Gambar](results/figures)
+[📄 Laporan Lengkap](Laporan_Teknis_PSE_Mohamad%20Farid%20Fiansyah.pdf) · [📊 Hasil Utama](results/main_mc.csv) · [🖼️ Gambar](results/figures)
 
 </div>
 
 ---
 
-## 🎯 Ringkasan
+## Ringkasan
 
 Studi ini mengevaluasi risiko penyimpangan suhu produk farmasi pada kotak EPS hipotetis berinsulasi 30 mm. Model menggabungkan **simpul udara–muatan**, **dinding busa satu dimensi**, dan **coolant pack berbasis entalpi**, kemudian dijalankan secara probabilistik dengan Monte Carlo.
 
 | Strategi | Jumlah Pack | Risiko Gagal Dasar | Catatan |
 |---|---:|---:|---|
-| ❄️ Pack beku | 8–14 | 97,0–100% | Risiko pembekuan tinggi |
-| 🧊 Pack terkondisi | 10–11 | **22–23%** | Risiko terendah pada skenario dasar |
+| Pack beku | 8–14 | 97,0–100% | Risiko pembekuan tinggi |
+| Pack terkondisi | 10–11 | **22–23%** | Risiko terendah pada skenario dasar |
 
 > [!NOTE]
 > Angka tersebut merupakan hasil simulasi bersyarat pada asumsi distribusi input. Hasil ini bukan prediksi kegagalan rute nyata atau validasi kemasan komersial.
@@ -40,7 +40,7 @@ Studi ini mengevaluasi risiko penyimpangan suhu produk farmasi pada kotak EPS hi
 
 ---
 
-## 🖼️ Hasil Visual
+## Hasil Visual
 
 <p align="center">
   <img src="results/figures/fig3_risk_vs_packs.png" width="49%" alt="Risiko terhadap jumlah pack">
@@ -63,7 +63,7 @@ Studi ini mengevaluasi risiko penyimpangan suhu produk farmasi pada kotak EPS hi
 
 ---
 
-## 🚀 Menjalankan Proyek
+## Menjalankan Proyek
 
 **Persyaratan:** Python 3, NumPy, SciPy, dan Matplotlib.
 
@@ -82,7 +82,7 @@ Menjalankan kedua bagian analisis ketahanan secara berurutan akan menggabungkan 
 
 ---
 
-## 📁 Struktur Proyek
+## Struktur Proyek
 
 ```text
 PSE FIX/
@@ -106,7 +106,7 @@ PSE FIX/
 
 ---
 
-## 📚 Sumber dan Status Data
+## Sumber dan Status Data
 
 | Jenis Data | Status | Penggunaan |
 |---|---|---|
@@ -115,12 +115,12 @@ PSE FIX/
 | Kopling `g`, keterlambatan, film, muatan | Asumsi | Analisis ketidakpastian |
 | Faktor kebocoran `f` | Kalibrasi | E004-025 sebagai kalibrasi, kotak lain sebagai pengujian hold-out |
 
-> [!IMPORTANT]
+> [!NOTES]
 > Faktor kebocoran dikalibrasi pada E004-025, sedangkan `g` tidak ditentukan oleh data WHO dan tetap merupakan parameter tidak pasti.
 
 ---
 
-## ✅ Verifikasi Implementasi
+## Verifikasi Implementasi
 
 | Pemeriksaan | Hasil |
 |---|---|
@@ -134,7 +134,7 @@ Pemeriksaan ini membuktikan konsistensi implementasi, bukan validasi kinerja kem
 
 ---
 
-## ⚠️ Batasan
+## Batasan
 
 - Suhu kompartemen-muatan adalah pendekatan lumped, bukan suhu aktual tiap produk.
 - Tidak ada koordinat atau tata letak pack; pengaruh posisi belum dihitung.
@@ -145,9 +145,9 @@ Pemeriksaan ini membuktikan konsistensi implementasi, bukan validasi kinerja kem
 
 ---
 
-## 📄 Dokumentasi
+## Dokumentasi
 
-Lihat [Laporan Teknis Cold Box](Laporan_Teknis_Cold_Box.pdf) untuk:
+Lihat [Laporan Teknis Cold Box](Laporan_Teknis_PSE_Mohamad%20Farid%20Fiansyah.pdf) untuk:
 
 - metode dan persamaan model;
 - tabel parameter serta data WHO;
@@ -158,6 +158,6 @@ Lihat [Laporan Teknis Cold Box](Laporan_Teknis_Cold_Box.pdf) untuk:
 
 <div align="center">
 
-**PSE_COLD_CHAIN** · Universitas Diponegoro · 2026
+**PSE_STUDY_CASE** · Mohamad Farid Fiansyah · 2026
 
 </div>
